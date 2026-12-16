@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-16 06:43",
+  "update_time": "2026-12-16 21:52",
   "tickers": [
     "GOOGL",
     "LI",
@@ -8,14 +8,14 @@
   ],
   "stocks": {
     "GOOGL": {
-      "price": 262.57,
-      "change_pct": -1.51,
-      "volume": 29540183,
+      "price": 266.0,
+      "change_pct": 1.31,
+      "volume": 33611512,
       "name": "谷歌",
       "sector": "科技",
       "flow": {
-        "direction": "流出",
-        "label": "$1163.5M 流出"
+        "direction": "流入",
+        "label": "$1341.1M 流入"
       },
       "news": [
         {
@@ -41,14 +41,14 @@
       ]
     },
     "LI": {
-      "price": 11.77,
-      "change_pct": -1.47,
-      "volume": 6464558,
+      "price": 11.31,
+      "change_pct": -3.91,
+      "volume": 4988316,
       "name": "理想汽车",
       "sector": "新能源车",
       "flow": {
         "direction": "流出",
-        "label": "$11.4M 流出"
+        "label": "$8.5M 流出"
       },
       "news": [
         {
@@ -74,14 +74,14 @@
       ]
     },
     "BG": {
-      "price": 86.28,
-      "change_pct": -1.17,
-      "volume": 1353670,
+      "price": 86.35,
+      "change_pct": 0.08,
+      "volume": 1178443,
       "name": "邦基",
       "sector": "农业",
       "flow": {
-        "direction": "流出",
-        "label": "$17.5M 流出"
+        "direction": "流入",
+        "label": "$15.3M 流入"
       },
       "news": [
         {
@@ -107,14 +107,14 @@
       ]
     },
     "BABA": {
-      "price": 82.9,
-      "change_pct": -2.87,
-      "volume": 11060361,
+      "price": 82.92,
+      "change_pct": 0.02,
+      "volume": 7520059,
       "name": "阿里巴巴",
       "sector": "电商/云",
       "flow": {
-        "direction": "流出",
-        "label": "$137.5M 流出"
+        "direction": "流入",
+        "label": "$93.5M 流入"
       },
       "news": [
         {
